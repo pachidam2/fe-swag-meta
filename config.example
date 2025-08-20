@@ -1,0 +1,18 @@
+# Fenegro Swagger API Scraper Configuration
+
+# API Configuration
+API_BASE_URL=https://api.fenergox.com
+API_VERSION=2.0
+
+# Output Configuration
+OUTPUT_DIR=output
+LOG_LEVEL=INFO
+
+# Processing Configuration
+MAX_CONCURRENT_REQUESTS=5
+REQUEST_TIMEOUT=30
+
+# Export Configuration
+DEFAULT_EXPORT_FORMAT=excel
+INCLUDE_SCHEMA_DETAILS=true
+INCLUDE_EXAMPLES=true
